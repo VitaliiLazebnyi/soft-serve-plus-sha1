@@ -1,3 +1,11 @@
+# ⚠️ Moved to [github.com/VitaliiLazebnyi/soft-serve-plus](https://github.com/VitaliiLazebnyi/soft-serve-plus)
+
+**This repository is archived.** It holds the old SHA-1 history of Soft Serve Plus.
+All development continues in the new SHA-256 repository:
+**[VitaliiLazebnyi/soft-serve-plus](https://github.com/VitaliiLazebnyi/soft-serve-plus)**.
+
+---
+
 # Soft Serve Plus
 
 <p>
