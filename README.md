@@ -1,9 +1,12 @@
-# Soft Serve Plus
+# ⚠️ Moved to [github.com/VitaliiLazebnyi/soft-serve-plus](https://github.com/VitaliiLazebnyi/soft-serve-plus)
 
-> [!IMPORTANT]
-> **This repository has moved.** It is the archived SHA-1 history of Soft Serve Plus.
-> Development continues in the SHA-256 repository:
-> **[VitaliiLazebnyi/soft-serve-plus](https://github.com/VitaliiLazebnyi/soft-serve-plus)**.
+**This repository is archived.** It holds the old SHA-1 history of Soft Serve Plus.
+All development continues in the new SHA-256 repository:
+**[VitaliiLazebnyi/soft-serve-plus](https://github.com/VitaliiLazebnyi/soft-serve-plus)**.
+
+---
+
+# Soft Serve Plus
 
 <p>
     <a href="https://github.com/VitaliiLazebnyi/soft-serve-plus/actions/workflows/build.yml"><img src="https://github.com/VitaliiLazebnyi/soft-serve-plus/actions/workflows/build.yml/badge.svg" alt="Build Status"></a>
