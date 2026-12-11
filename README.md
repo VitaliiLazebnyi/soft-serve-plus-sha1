@@ -1,5 +1,10 @@
 # Soft Serve Plus
 
+> [!IMPORTANT]
+> **This repository has moved.** It is the archived SHA-1 history of Soft Serve Plus.
+> Development continues in the SHA-256 repository:
+> **[VitaliiLazebnyi/soft-serve-plus](https://github.com/VitaliiLazebnyi/soft-serve-plus)**.
+
 <p>
     <a href="https://github.com/VitaliiLazebnyi/soft-serve-plus/actions/workflows/build.yml"><img src="https://github.com/VitaliiLazebnyi/soft-serve-plus/actions/workflows/build.yml/badge.svg" alt="Build Status"></a>
 </p>
